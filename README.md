@@ -1,4 +1,4 @@
-# MetaMask Clone - Working (Plain CSS + ERC-20 demo)
+# MetaMask Clone - Working (Plain CSS + ERC-20)
 
 Quick start:
 1. Install Node 16+
