@@ -1,0 +1,5 @@
+html,body,#root{height:100%}
+body{background:#f3f4f6;margin:0}
+input{padding:8px;border:1px solid #ddd;border-radius:4px}
+button{padding:8px 12px;border-radius:6px;border:0;background:#2563eb;color:#fff}
+button:disabled{opacity:0.6}
